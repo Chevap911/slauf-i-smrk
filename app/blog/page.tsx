@@ -18,6 +18,13 @@ export const metadata: Metadata = {
 
 const articles = [
     {
+        title: 'Pranje opločnika ispred poslovnih i javnih objekata u Zagrebu',
+        excerpt: 'Opločnik ispred trgovine, kolodvora ili zgrade peremo vrućom vodom do 130 °C, noću i uz probni dio. Primjer s kolodvora u Samoboru i što pranje ne može.',
+        slug: '/blog/pranje-oplocnika-poslovni-objekti',
+        date: '2026-12-01',
+        category: 'Naš posao',
+    },
+    {
         title: 'Koliko košta čišćenje kamena u Zagrebu? Terase, staze i stepenice',
         excerpt: 'Čišćenje kamenih površina je od 5 € po m² (cijena na 10. 9. 2026.: 5–7 €/m²). Primjeri računice za 20, 40 i 80 m², od čega ovisi cijena i što pranje kamena ne može popraviti.',
         slug: '/blog/koliko-kosta-ciscenje-kamenih-povrsina-zagreb',

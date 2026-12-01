@@ -25,6 +25,7 @@ const GUIDES = {
     'koliko-kosta-ciscenje-grobnog-mjesta': 'Koliko košta čišćenje grobnog mjesta',
     'koliko-kosta-kemijsko-ciscenje-namjestaja': 'Koliko košta kemijsko čišćenje namještaja',
     'uklanjanje-grafita-zagreb': 'Uklanjanje grafita u Zagrebu',
+    'pranje-oplocnika-poslovni-objekti': 'Pranje opločnika ispred poslovnih objekata',
 } as const;
 
 type GuideSlug = keyof typeof GUIDES;
@@ -68,6 +69,7 @@ export const SERVICE_GUIDES: Record<string, ServiceGuide[]> = {
     '/usluge/odrzavanje-grobnih-mjesta': guides('koliko-kosta-ciscenje-grobnog-mjesta'),
     '/usluge/kemijsko-ciscenje-namjestaja': guides('koliko-kosta-kemijsko-ciscenje-namjestaja'),
     '/usluge/poslovni-objekti': guides(
+        'pranje-oplocnika-poslovni-objekti',
         'uklanjanje-grafita-zagreb',
         'pranje-vrucom-vodom-ulje-zvakace',
     ),

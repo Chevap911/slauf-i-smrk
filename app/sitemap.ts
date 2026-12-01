@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ];
 
     const blog: { slug: string; date: string }[] = [
+        { slug: 'pranje-oplocnika-poslovni-objekti', date: '2026-12-01' },
         { slug: 'koliko-kosta-ciscenje-kamenih-povrsina-zagreb', date: '2026-11-01' },
         { slug: 'ciscenje-nadgrobnog-spomenika-svi-sveti', date: '2026-11-01' },
         { slug: 'pranje-vrucom-vodom-ulje-zvakace', date: '2026-10-10' },
